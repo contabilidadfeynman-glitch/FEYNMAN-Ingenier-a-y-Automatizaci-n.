@@ -1,0 +1,152 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>FEYNMAN Ingeniería y Automatización</title>
+
+<style>
+body {
+    margin: 0;
+    font-family: Arial, sans-serif;
+    background-color: #0b1120;
+    color: white;
+}
+
+header {
+    background: #111827;
+    padding: 20px;
+    text-align: center;
+}
+
+nav a {
+    color: #38bdf8;
+    margin: 0 15px;
+    text-decoration: none;
+    font-weight: bold;
+}
+
+.hero {
+    padding: 90px 20px;
+    text-align: center;
+    background: linear-gradient(135deg,#0ea5e9,#1e3a8a);
+}
+
+section {
+    padding: 70px 20px;
+    text-align: center;
+}
+
+.card-container {
+    display: flex;
+    flex-wrap: wrap;
+    justify-content: center;
+}
+
+.card {
+    background: #1f2937;
+    margin: 15px;
+    padding: 25px;
+    border-radius: 10px;
+    width: 300px;
+    transition: 0.3s;
+}
+
+.card:hover {
+    transform: translateY(-5px);
+}
+
+input, textarea {
+    width: 80%;
+    padding: 12px;
+    margin: 10px 0;
+    border-radius: 6px;
+    border: none;
+}
+
+button {
+    background: #0ea5e9;
+    border: none;
+    padding: 12px 25px;
+    color: white;
+    cursor: pointer;
+    border-radius: 6px;
+    font-weight: bold;
+}
+
+button:hover {
+    background: #0284c7;
+}
+
+footer {
+    background: #111827;
+    padding: 25px;
+    font-size: 14px;
+}
+</style>
+</head>
+
+<body>
+
+<header>
+<h1>FEYNMAN Ingeniería y Automatización</h1>
+<nav>
+<a href="#servicios">Servicios</a>
+<a href="#contacto">Contacto</a>
+</nav>
+</header>
+
+<section class="hero">
+<h2>Integradores de Soluciones Industriales</h2>
+<p>Diseño Mecánico · Automatización · Programación de PLC · Robótica Industrial</p>
+<a href="#contacto"><button>Solicitar Cotización</button></a>
+</section>
+
+<section id="servicios">
+<h2>Nuestros Servicios</h2>
+
+<div class="card-container">
+<div class="card">
+<h3>Diseño Mecánico</h3>
+<p>Modelado 3D, ingeniería de detalle y desarrollo de maquinaria industrial.</p>
+</div>
+
+<div class="card">
+<h3>Automatización Industrial</h3>
+<p>Programación de PLC, HMI, SCADA y control de procesos industriales.</p>
+</div>
+
+<div class="card">
+<h3>Robótica Industrial</h3>
+<p>Integración y programación de robots industriales y celdas automatizadas.</p>
+</div>
+</div>
+</section>
+
+<section id="contacto">
+<h2>Solicita una Cotización</h2>
+
+<form action="https://formspree.io/f/xxxxxxxx" method="POST">
+<input type="text" name="nombre" placeholder="Nombre" required>
+<br>
+<input type="email" name="email" placeholder="Correo electrónico" required>
+<br>
+<textarea name="mensaje" rows="5" placeholder="Describe tu proyecto" required></textarea>
+<br>
+<button type="submit">Enviar Solicitud</button>
+</form>
+
+<br><br>
+
+<a href="https://wa.me/5210000000000">
+<button>Contactar por WhatsApp</button>
+</a>
+
+</section>
+
+<footer>
+© 2026 FEYNMAN Ingeniería y Automatización
+</footer>
+
+</body>
+</html>
